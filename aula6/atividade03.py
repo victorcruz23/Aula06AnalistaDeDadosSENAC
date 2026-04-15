@@ -1,14 +1,15 @@
 answer = "S"
 valor = 0
-desconto = valor * 0,1
+desconto = valor * 0.1
 
 while answer != "N":
     i = float(input('Informe o valor da Venda: '))
-if valor > 1000:
-    print (f'Valor do desconto de R$: {desconto}, Valor total R$: {desconto + valor}')
-else:
-    print (f'O valor total é de R$: {valor}')
+    valor = i
+    if valor > 1000:
+        print (f'Valor do desconto de R$: {valor * 0.1}, Valor total R$: {valor - (valor * 0.1)}')
+    else:
+        print (f'O valor total é de R$: {valor}')
+    answer = input ("Continuar a digitar? [S/N] ").upper().strip()[0]
 
-valor += i
-answer = input ("Continuar a digitar? [S/N] ").upper().strip()[0]
+
 
